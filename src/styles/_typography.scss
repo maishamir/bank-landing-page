@@ -1,3 +1,5 @@
+@use './variables' as *;
+
 @mixin public($size, $height, $spacing: 0, $weight: normal) {
   font-family: "Public Sans", sans-serif;
   font-weight: $weight;
@@ -5,36 +7,44 @@
   letter-spacing: $spacing;
 }
 
-@mixin tp1 {
+@mixin tp1($color: $blue-950) {
   @include public(3.5rem, 120%, -1px, 300);
+  color: $color;
 }
 
-@mixin tp2 {
+@mixin tp2($color: $blue-950) {
   @include public(2.5rem, 120%, -0.75px, 300);
+  color: $color;
 }
 
-@mixin tp3 {
+@mixin tp3($color: $blue-950) {
   @include public(2rem, 120%, -0.5px, 300);
+  color: $color;
 }
 
-@mixin tp4 {
+@mixin tp4($color: $blue-950) {
   @include public(1.5rem, 115%, -0.4px, 300);
+  color: $color;
 }
 
-@mixin tp5 {
+@mixin tp5($color: $blue-950) {
   @include public(1.125rem, 155%, -0.25px);
+  color: $color;
 }
 
-@mixin tp6 {
+@mixin tp6($color: $blue-950) {
   @include public(1rem, 120%, -0.25px, 300);
+  color: $color;
 }
 
-@mixin tp7-bold {
+@mixin tp7-bold($color: $blue-950) {
   @include public(0.875rem, 115%, $weight: bold);
+  color: $color;
 }
 
-@mixin tp7-reg {
+@mixin tp7-reg($color: $blue-950) {
   @include tp7-bold;
+  color: $color;
   font-weight: normal;
 }
 

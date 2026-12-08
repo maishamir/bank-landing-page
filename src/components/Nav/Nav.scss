@@ -1,0 +1,42 @@
+@use "../../styles/mixins" as *;
+@use "../../styles/variables" as *;
+@use "../../styles/typography" as *;
+
+.nav {
+  @include flex-gap(0, row);
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  position: relative;
+
+  &__menuButton {
+    border: none;
+    background-color: transparent;
+  }
+
+  &__nav {
+    display: none;
+    list-style-type: none;
+
+    @include small-screen {
+      &--open {
+        @include flex-gap(1rem);
+        position: absolute;
+        top: 100%;
+        background-color: $gray-100;
+        border-radius: 0.25rem;
+        left: 1.5rem;   
+        right: 1.5rem;
+        align-items: center;
+        padding: 2rem;
+        margin-top: 1.5rem;
+      }
+    }
+  }
+  &__item {
+    a {
+      text-decoration: none;
+      @include tp5;
+    }
+  }
+}
