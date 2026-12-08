@@ -71,14 +71,18 @@ To see how you can add code snippets, see below:
 ```
 
 ```css
-.proud-of-this-css {
-  color: papayawhip;
+//this only applies hover effects to devices that have hover effect
+@media (hover: hover) {
+  &:hover {
+    background: #0056b3;
+    cursor: pointer;
+  }
 }
 ```
 
 ```js
 const proudOfThisFunc = () => {
-  console.log('🎉');
+  console.log("🎉");
 };
 ```
 

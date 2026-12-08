@@ -5,6 +5,7 @@
   font-weight: $weight;
   font-size: $size;
   letter-spacing: $spacing;
+  line-height: $height;
 }
 
 @mixin tp1($color: $blue-950) {
@@ -38,7 +39,7 @@
 }
 
 @mixin tp7-bold($color: $blue-950) {
-  @include public(0.875rem, 115%, $weight: bold);
+  @include public(0.875rem, 200%, $weight: bold);
   color: $color;
 }
 
