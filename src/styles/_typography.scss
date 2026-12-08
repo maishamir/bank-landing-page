@@ -1,0 +1,43 @@
+@mixin public($size, $height, $spacing: 0, $weight: normal) {
+  font-family: "Public Sans", sans-serif;
+  font-weight: $weight;
+  font-size: $size;
+  letter-spacing: $spacing;
+}
+
+@mixin tp1 {
+  @include public(3.5rem, 120%, -1px, 300);
+}
+
+@mixin tp2 {
+  @include public(2.5rem, 120%, -0.75px, 300);
+}
+
+@mixin tp3 {
+  @include public(2rem, 120%, -0.5px, 300);
+}
+
+@mixin tp4 {
+  @include public(1.5rem, 115%, -0.4px, 300);
+}
+
+@mixin tp5 {
+  @include public(1.125rem, 155%, -0.25px);
+}
+
+@mixin tp6 {
+  @include public(1rem, 120%, -0.25px, 300);
+}
+
+@mixin tp7-bold {
+  @include public(0.875rem, 115%, $weight: bold);
+}
+
+@mixin tp7-reg {
+  @include tp7-bold;
+  font-weight: normal;
+}
+
+@mixin tp8 {
+  @include public(0.625rem, 115%);
+}

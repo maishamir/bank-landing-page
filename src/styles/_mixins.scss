@@ -1,0 +1,25 @@
+@use "./variables" as *;
+
+@mixin tablet {
+    @media (min-width: $tablet-breakpoint) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (min-width: $desktop-breakpoint) {
+        @content;
+    }
+}
+
+@mixin small-screen {
+    @media (max-width: ($desktop-breakpoint - 1)) {
+        @content;
+    }
+}
+
+@mixin flex-gap($gap, $direction: column){
+    display: flex;
+    flex-direction: $direction;
+    gap: $gap;
+}
