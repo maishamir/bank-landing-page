@@ -1,4 +1,4 @@
-@use './variables' as *;
+@use "./variables" as *;
 
 @mixin public($size, $height, $spacing: 0, $weight: normal) {
   font-family: "Public Sans", sans-serif;
@@ -45,10 +45,12 @@
 
 @mixin tp7-reg($color: $blue-950) {
   @include tp7-bold;
+  line-height: 115%;
   color: $color;
   font-weight: normal;
 }
 
-@mixin tp8 {
+@mixin tp8($color: $blue-950) {
   @include public(0.625rem, 115%);
+  color: $color;
 }
