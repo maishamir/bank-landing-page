@@ -1,0 +1,46 @@
+@use "../../styles/mixins" as *;
+@use "../../styles/variables" as *;
+@use "../../styles/typography" as *;
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  &__img {
+    height: 17.5rem;
+    width: 100%;
+    position: relative;
+    background-image: url("../../assets/images/bg-intro-mobile.svg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: center 50%;
+    bottom: 0;
+
+    &--mockup {
+      position: absolute;
+      width: 95%;
+      object-fit: cover;
+      left: 50%;
+      transform: translateX(-50%);
+      object-position: bottom;
+      bottom: 0;
+    }
+  }
+
+  &__content {
+    padding: 3rem 1.5rem 3.5rem;
+    @include flex-gap(1.5rem);
+    align-items: center;
+    text-align: center;
+  }
+
+  &__title {
+    @include tp2;
+  }
+
+  &__text {
+    @include tp7-reg($gray-600);
+  }
+}
