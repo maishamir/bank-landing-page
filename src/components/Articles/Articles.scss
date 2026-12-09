@@ -1,0 +1,17 @@
+@use "../../styles/mixins" as *;
+@use "../../styles/variables" as *;
+@use "../../styles/typography" as *;
+
+.articles {
+    background: $gray-50;
+    padding: 4rem 1.5rem;
+    @include flex-gap(3rem);
+    align-items: center;
+  &__title {
+    @include tp3;
+  }
+
+  &__list {
+    @include flex-gap(1rem);
+  }
+}

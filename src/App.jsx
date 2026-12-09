@@ -1,4 +1,5 @@
 import "./App.scss";
+import Articles from "./components/Articles/Articles";
 import Button from "./components/Button/Button";
 import Card from "./components/Card/Card";
 import Features from "./components/Features/Features";
@@ -12,6 +13,7 @@ function App() {
       <Nav />
       <Hero />
       <Features />
+      <Articles />
       <Footer />
     </>
   );
