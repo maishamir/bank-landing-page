@@ -42,9 +42,11 @@
     @include tp7-reg(rgba(255, 255, 255, 0.5));
   }
 
+  &__button {
+    @include flex-gap(1.5rem);
+  }
   @include desktop {
     &__button {
-      @include flex-gap(1.5rem);
       margin-left: auto;
       align-items: flex-end;
     }
