@@ -8,6 +8,11 @@
   @include flex-gap(2rem);
   align-items: center;
 
+  @include desktop {
+    @include flex-gap(7.5rem, row);
+    padding: 3rem 10.3125rem;
+  }
+
   &__links {
     @include flex-gap(2rem);
   }
@@ -22,9 +27,26 @@
     list-style-type: none;
     text-align: center;
     @include tp7-reg(white);
+
+    @include desktop {
+      display: grid;
+      grid-template-columns: repeat(2, 11.25rem);
+      grid-template-rows: repeat(3, 1fr);
+      grid-auto-flow: column;
+      text-align: left;
+      column-gap: 2rem;
+    }
   }
 
   &__copyright {
     @include tp7-reg(rgba(255, 255, 255, 0.5));
+  }
+
+  @include desktop {
+    &__button {
+      @include flex-gap(1.5rem);
+      margin-left: auto;
+      align-items: flex-end;
+    }
   }
 }

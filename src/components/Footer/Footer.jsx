@@ -41,18 +41,23 @@ function Footer() {
         </ul>
       </div>
 
-        <nav aria-label="Footer navigation">
-            <ul className="footer__nav">
-                <li className="footer__item">About Us</li>
-                <li className="footer__item">Contact</li>
-                <li className="footer__item">Blog</li>
-                <li className="footer__item">Careers</li>
-                <li className="footer__item">Support</li>
-                <li className="footer__item">Privacy Policy</li>
-            </ul>
-        </nav>
+      <nav aria-label="Footer navigation">
+        <ul className="footer__nav">
+          <li className="footer__item">About Us</li>
+          <li className="footer__item">Contact</li>
+          <li className="footer__item">Blog</li>
+          <li className="footer__item">Careers</li>
+          <li className="footer__item">Support</li>
+          <li className="footer__item">Privacy Policy</li>
+        </ul>
+      </nav>
+      <div className="footer__button">
         <Button />
-        <small className="footer__copyright"> &copy; Digitalbank. All Rights Reserved</small>
+        <small className="footer__copyright">
+          {" "}
+          &copy; Digitalbank. All Rights Reserved
+        </small>
+      </div>
     </footer>
   );
 }
