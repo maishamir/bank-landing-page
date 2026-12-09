@@ -1,0 +1,45 @@
+@use "../../styles/mixins" as *;
+@use "../../styles/variables" as *;
+@use "../../styles/typography" as *;
+
+.features {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background: $gray-100;
+  @include flex-gap(3rem);
+
+  &__text {
+    @include flex-gap(1rem);
+  }
+  &__title {
+    @include tp3;
+  }
+
+  &__subtitle {
+    @include tp7-reg($gray-600);
+  }
+
+  &__list {
+    @include flex-gap(2rem);
+  }
+}
+
+.feature-card {
+  @include flex-gap(2.5rem);
+  align-items: center;
+
+  &__img {
+  }
+
+  &__content {
+    @include flex-gap(1.5rem);
+  }
+
+  &__title {
+    @include tp4;
+  }
+
+  &__desc {
+    @include tp7-reg($gray-600);
+  }
+}
