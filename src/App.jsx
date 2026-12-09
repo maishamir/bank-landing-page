@@ -1,6 +1,7 @@
 import "./App.scss";
 import Button from "./components/Button/Button";
 import Card from "./components/Card/Card";
+import Footer from "./components/Footer/Footer";
 import Nav from "./components/Nav/Nav";
 
 function App() {
@@ -9,6 +10,7 @@ function App() {
       <Nav />
       <Button />
       <Card />
+      <Footer />
     </>
   );
 }

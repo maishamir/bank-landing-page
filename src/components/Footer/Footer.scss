@@ -1,0 +1,30 @@
+@use "../../styles/mixins" as *;
+@use "../../styles/variables" as *;
+@use "../../styles/typography" as *;
+
+.footer {
+  background: $blue-950;
+  padding-block: 3.5rem;
+  @include flex-gap(2rem);
+  align-items: center;
+
+  &__links {
+    @include flex-gap(2rem);
+  }
+
+  &__social-links {
+    list-style-type: none;
+    @include flex-gap(1rem, row);
+  }
+
+  &__nav {
+    @include flex-gap(1rem);
+    list-style-type: none;
+    text-align: center;
+    @include tp7-reg(white);
+  }
+
+  &__copyright {
+    @include tp7-reg(rgba(255, 255, 255, 0.5));
+  }
+}
