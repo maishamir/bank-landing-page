@@ -8,6 +8,7 @@
   align-items: center;
   position: relative;
   overflow: hidden;
+  background-color: $gray-50;
 
   @include desktop {
     flex-direction: row-reverse;
@@ -69,6 +70,11 @@
 
     @include tablet {
       padding: 3rem 10rem 4.5rem;
+    }
+
+    @include desktop {
+      align-items: flex-start;
+      text-align: left;
     }
   }
 

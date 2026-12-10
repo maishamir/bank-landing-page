@@ -83,6 +83,14 @@
       }
     }
 
+    @media (hover: hover) {
+      &:hover:not(.nav__item--active) {
+        a {
+          color: #2d314dc0;
+        }
+      }
+    }
+
     @include desktop {
       position: relative;
 
