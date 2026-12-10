@@ -7,11 +7,23 @@
     padding: 4rem 1.5rem;
     @include flex-gap(3rem);
     align-items: center;
+
+    @include tablet {
+      padding: 5rem;
+    }
   &__title {
     @include tp3;
+
+    @include tablet {
+      @include tp2;
+    }
   }
 
   &__list {
     @include flex-gap(1rem);
+    @include tablet {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
   }
 }
