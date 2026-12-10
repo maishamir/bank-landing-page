@@ -1,6 +1,5 @@
 import "./Hero.scss";
 import Button from "../Button/Button";
-import bgMobile from "../../assets/images/bg-intro-mobile.svg";
 import mockups from "../../assets/images/image-mockups.png";
 
 function Hero() {

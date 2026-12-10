@@ -8,24 +8,37 @@
   align-items: center;
   position: relative;
   overflow: hidden;
+  // height: 42.6875rem;
   &__img {
-    height: 17.5rem;
+    aspect-ratio: 375/340;
     width: 100%;
     position: relative;
     background-image: url("../../assets/images/bg-intro-mobile.svg");
     background-repeat: no-repeat;
     background-size: 100% auto;
     background-position: center 50%;
-    bottom: 0;
+    overflow: hidden;
+
+    @include tablet {
+      aspect-ratio: 768 / 560;
+      background-image: url("../../assets/images/bg-intro-desktop.svg");
+      background-size: 135% auto;
+      background-position: 30% bottom;
+      bottom: 1.5rem;
+    }
 
     &--mockup {
       position: absolute;
       width: 95%;
-      object-fit: cover;
+      height: auto;
       left: 50%;
       transform: translateX(-50%);
-      object-position: bottom;
       bottom: 0;
+
+      @include tablet {
+        width: 85%;
+        bottom: -1.5rem;
+      }
     }
   }
 
