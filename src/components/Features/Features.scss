@@ -12,8 +12,19 @@
     padding: 5rem;
   }
 
+  @include desktop {
+    padding: 6rem 10rem;
+
+    @include flex-gap(4.5rem);
+  }
+
   &__text {
     @include flex-gap(1rem);
+
+    @include desktop {
+      @include flex-gap(2rem);
+      align-items: flex-start;
+    }
   }
   &__title {
     @include tp3;
@@ -29,6 +40,11 @@
     @include tablet {
       @include tp5($gray-600);
     }
+
+    @include desktop {
+      text-align: left;
+      max-width: 60ch;
+    }
   }
 
   &__list {
@@ -41,6 +57,10 @@
       row-gap: 4rem;
       column-gap: 3.5rem;
     }
+
+    @include desktop {
+      @include flex-gap(2rem, row);
+    }
   }
 }
 
@@ -51,9 +71,6 @@
   @include tablet {
     align-items: flex-start;
     text-align: left;
-  }
-
-  &__img {
   }
 
   &__content {
