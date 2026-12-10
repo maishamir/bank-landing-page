@@ -47,13 +47,25 @@
     @include flex-gap(1.5rem);
     align-items: center;
     text-align: center;
+
+    @include tablet {
+      padding: 3rem 10rem 4.5rem;
+    }
   }
 
   &__title {
     @include tp2;
+
+    @include tablet {
+      @include tp1;
+    }
   }
 
   &__text {
     @include tp7-reg($gray-600);
+
+    @include tablet {
+      @include tp5($gray-600)
+    }
   }
 }
