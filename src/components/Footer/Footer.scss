@@ -28,6 +28,7 @@
     text-align: center;
     @include tp7-reg(white);
 
+
     @include desktop {
       display: grid;
       grid-template-columns: repeat(2, 11.25rem);
@@ -50,6 +51,15 @@
     &__button {
       margin-left: auto;
       align-items: flex-end;
+    }
+  }
+
+  &__item {
+    @media (hover:hover) {
+      &:hover {
+        color: $green-400;
+        cursor: pointer;
+      }
     }
   }
 }
