@@ -72,4 +72,3 @@ Users should be able to:
 - Website - [Maisha Mir](https://maishamir.github.io)
 - LinkedIn - [Maisha Mir](https://linkedin.com/in/maishamir)
 - Frontend Mentor - [@maishamir](https://www.frontendmentor.io/profile/maishamir)
-- Instagram - [@maisha.mir](https://instagram.com/maisha.mir)
