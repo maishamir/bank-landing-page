@@ -4,9 +4,13 @@
 
 .card {
   @include flex-gap(0);
+  @include desktop {
+    flex: 1;
+  }
   &__image {
     width: 100%;
     img {
+      aspect-ratio: 51/40;
       display: block;
       width: inherit;
       object-fit: cover;

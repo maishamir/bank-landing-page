@@ -1,4 +1,3 @@
-import currencyImg from "../../assets/images/image-currency.jpg";
 import "./Card.scss";
 
 function Card({imgURL, author, title, desc}) {
