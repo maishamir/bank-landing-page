@@ -9,6 +9,10 @@
   padding: 1.5rem;
   position: relative;
 
+  @include tablet {
+    padding-inline: 5rem;
+  }
+
   @include small-screen {
     &:has(.nav__nav--open) {
       &::before {
@@ -54,6 +58,11 @@
         padding: 2rem;
         margin-top: 1.5rem;
         z-index: 10;
+
+        @include tablet {
+          left: 5rem;
+          right: 5rem;
+        }
       }
     }
 

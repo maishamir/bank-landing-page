@@ -44,6 +44,7 @@
 
   &__button {
     @include flex-gap(1.5rem);
+    align-items: center;
   }
   @include desktop {
     &__button {
