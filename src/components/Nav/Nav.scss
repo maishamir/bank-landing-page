@@ -8,6 +8,8 @@
   align-items: center;
   padding: 1.5rem;
   position: relative;
+  z-index: 6;
+  background-color: white;
 
   @include tablet {
     padding-inline: 5rem;

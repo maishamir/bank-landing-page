@@ -8,6 +8,12 @@
   align-items: center;
   position: relative;
   overflow: hidden;
+
+  @include desktop {
+    flex-direction: row-reverse;
+    overflow-y: visible;
+    overflow-x: clip;
+  }
   // height: 42.6875rem;
   &__img {
     aspect-ratio: 375/340;
@@ -27,6 +33,13 @@
       bottom: 1.5rem;
     }
 
+    @include desktop {
+      aspect-ratio: 800 / 656;
+      background-position: 15% 70%;
+      background-size: 150% auto;
+      overflow: visible;
+    }
+
     &--mockup {
       position: absolute;
       width: 95%;
@@ -38,6 +51,12 @@
       @include tablet {
         width: 85%;
         bottom: -1.5rem;
+      }
+
+      @include desktop {
+        width: 100%;
+        left: 65%;
+        bottom: -5rem;
       }
     }
   }
@@ -65,7 +84,7 @@
     @include tp7-reg($gray-600);
 
     @include tablet {
-      @include tp5($gray-600)
+      @include tp5($gray-600);
     }
   }
 }
